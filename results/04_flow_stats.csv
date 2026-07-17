@@ -1,0 +1,7 @@
+stat,value,reference
+coherence_pct,100.0,100.0
+cosine_time_halves,0.9883,
+cosine_name_halves_mean,0.9926,0.9904
+loop_asym_mean,0.2321,0.001
+loop_asym_t,35.044,
+loop_asym_pct_pos,89.5,50.2

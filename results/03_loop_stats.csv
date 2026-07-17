@@ -1,0 +1,9 @@
+stat,observed,surrogate_mean,p_two_sided,note
+loop_area,5.0763,5.276,0.92,orbit size (exists under null)
+loop_asym,0.4666,0.0042,0.0,ZERO if time-reversible <- the key stat
+TR_1,0.0127,-0.0017,0.66,irreversibility skew
+TR_5,-0.1707,0.0,0.0,irreversibility skew
+TR_10,0.0174,-0.0012,0.7,irreversibility skew
+TR_20,0.1815,0.0001,0.0,irreversibility skew
+rot_consistency,0.1721,0.1396,0.005,mean step -4.88 deg (CW)
+r_star,1.119,1.1302,0.625,preferred radius (descriptive vs null)
