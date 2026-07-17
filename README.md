@@ -86,12 +86,12 @@ survives is structure beyond linear mean reversion.
 
 ## The MAD series
 
-1. **MAD-Markov** — regime transitions: position in the band predicts the next
+1. **[MAD-Markov](https://github.com/madvelocity/MAD-Markov-Model)** — regime transitions: position in the band predicts the next
    regime move, calibrated out of sample.
 2. **[MAD-Velocity](https://github.com/madvelocity/MAD-Velocity-Signal)** —
    velocity decomposition: who moves the gap (price vs the average), and the
    velocity-gated entry rule.
-3. **MAD-Manifold** (this repo) — the phase-space geometry and flow of the
+3. **[MAD-Manifold](https://github.com/madvelocity/MAD-Manifold)** (this repo) — the phase-space geometry and flow of the
    indicator itself.
 
 ## Citation
